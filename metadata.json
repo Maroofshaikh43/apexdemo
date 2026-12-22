@@ -1,0 +1,6 @@
+{
+  "name": "APEX Tutorials",
+  "description": "Science tuition centre for Class 10, 1st & 2nd PU (PCMB / PCMC), and NEET preparation near Bull Temple, Basavanagudi, Bengaluru.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

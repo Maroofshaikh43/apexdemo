@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Public Sans", system-ui, -apple-system, sans-serif;
+
+  --color-forest: #0F3D2E;
+  --color-forest-deep: #0A2B20;
+  --color-forest-soft: #164E3C;
+  --color-surface: #F4F7F5;
+  --color-surface-line: #DCE4DF;
+  --color-ink: #14201B;
+  --color-ink-muted: #465750;
+  --color-gold: #D4A94B;
+  --color-gold-hover: #C29639;
+  --color-gold-ink: #8A691B;
+  --color-whatsapp: #1E8E4E;
+  --color-whatsapp-hover: #17733F;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #ffffff;
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
